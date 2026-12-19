@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Side conversation auto titles",
+    "description": "Automatically titles each side conversation from its first human message with one auxiliary model request, and backfills existing default-titled side conversations. It renames no other sessions, keeps manual titles, and leaves the default title on failure."
+  }
+}
